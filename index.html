@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html>
+
+<head target="_blank">
+  <title>Tarot Card</title>
+
+ <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.0/css/bootstrap.min.css">
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.0/js/bootstrap.min.js"></script>
+
+  <link rel="stylesheet" type="text/css" href="style.css">
+
+</head>
+
+<body background="https://i.pinimg.com/1200x/6d/24/84/6d24848ff224afaad40c401f2c0e1a6f.jpg"
+  style="background-size: cover; background-repeat: no-repeat; background-attachment: fixed;">
+
+  <h1 align="center" style="font-family: 'Lobster Two', sans-serif; font-weight: 700; font-style: italic; color: rgb(211, 163, 255);">Tarot Deck</h1>
+  <br>
+  <span>
+
+    <div class="flip-card" id="flip1">
+      <div class="flip-card-inner">
+        <div class="flip-card-front">
+          <img src="https://gfx.tarot.com/images/site/decks/universal-waite/full_size/0.jpg" alt="The Fool">
+        </div>
+        <div class="flip-card-back">
+          <h2>The Fool</h2>
+          <p>Card Number: 0</p>
+          <p>Element: Air</p>
+          <p>Association: Uranus</p>
+          <p> Core Message: Trust the process, embrace new experiences, and don't let fear stop you from taking the
+            first step.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="flip-card" id="flip2">
+      <div class="flip-card-inner">
+        <div class="flip-card-front">
+          <img src="https://gfx.tarot.com/images/site/decks/universal-waite/full_size/1.jpg" alt="The Magician">
+        </div>
+        <div class="flip-card-back">
+          <h2>The Magician</h2>
+          <p>Card Number: 1</p>
+          <p>Element: Air</p>
+          <p>Association: Mercury</p>
+          <p>Core Message: You have what it takes to make things happen. Focus your energy and take action.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="flip-card" id="flip3">
+      <div class="flip-card-inner">
+        <div class="flip-card-front">
+          <img src="https://gfx.tarot.com/images/site/decks/universal-waite/full_size/2.jpg" alt="The High Priestess">
+        </div>
+        <div class="flip-card-back">
+          <h2>The High Priestess</h2>
+          <p>Card Number: 2</p>
+          <p>Element: Water</p>
+          <p>Association: Moon</p>
+          <p>Core Message: Look within for answers. Not everything needs to be understood or revealed right away.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="flip-card" id="flip4">
+      <div class="flip-card-inner">
+        <div class="flip-card-front">
+          <img src="https://gfx.tarot.com/images/site/decks/universal-waite/full_size/3.jpg" alt="The Empress">
+        </div>
+        <div class="flip-card-back">
+          <h2>The Empress</h2>
+          <p>Card Number: 3</p>
+          <p>Element: Earth</p>
+          <p>Association: Venus</p>
+          <p>Core Message: Embrace your creativity, nurture what matters, and allow yourself to receive abundance.</p>
+        </div>
+      </div>
+    </div>
+  </span>
+
+  <span>
+    <div class="flip-card" id="flip5">
+      <div class="flip-card-inner">
+        <div class="flip-card-front">
+          <img src="https://gfx.tarot.com/images/site/decks/universal-waite/full_size/4.jpg" alt="The Emperor">
+        </div>
+        <div class="flip-card-back">
+          <h2>The Emperor</h2>
+          <p>Card Number: 4</p>
+          <p>Element: Fire</p>
+          <p>Association: Mars</p>
+          <p>Core Message: Take control, establish boundaries, and create a stable foundation.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="flip-card" id="flip6">
+      <div class="flip-card-inner">
+        <div class="flip-card-front">
+          <img src="https://gfx.tarot.com/images/site/decks/universal-waite/full_size/5.jpg" alt="The Hierophant">
+        </div>
+        <div class="flip-card-back">
+          <h2>The Hierophant</h2>
+          <p>Card Number: 5</p>
+          <p>Element: Earth</p>
+          <p>Association: Taurus</p>
+          <p>Core Message: Learn from tradition, seek guidance, and stay true to your values.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="flip-card" id="flip7">
+      <div class="flip-card-inner">
+        <div class="flip-card-front">
+          <img src="https://gfx.tarot.com/images/site/decks/universal-waite/full_size/6.jpg" alt="The Lovers">
+        </div>
+        <div class="flip-card-back">
+          <h2>The Lovers</h2>
+          <p>Card Number: 6</p>
+          <p>Element: Air</p>
+          <p>Association: Gemini</p>
+          <p>Core Message: Make choices that align with your values and attract positive relationships.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="flip-card" id="flip8">
+      <div class="flip-card-inner">
+        <div class="flip-card-front">
+          <img src="https://gfx.tarot.com/images/site/decks/universal-waite/full_size/7.jpg" alt="The Chariot">
+        </div>
+        <div class="flip-card-back">
+          <h2>The Chariot</h2>
+          <p>Card Number: 7</p>
+          <p>Element: Water</p>
+          <p>Association: Cancer</p>
+          <p>Core Message: True control comes from self-discipline, not force or aggression.</p>
+        </div>
+      </div>
+    </div>
+  </span>
+
+  <span>
+    <div class="flip-card" id="flip9">
+      <div class="flip-card-inner">
+        <div class="flip-card-front">
+          <img src="https://gfx.tarot.com/images/site/decks/universal-waite/full_size/8.jpg" alt="Strength">
+        </div>
+        <div class="flip-card-back">
+          <h2>Strength</h2>
+          <p>Card Number: 8</p>
+          <p>Element: Fire</p>
+          <p>Association: Sun</p>
+          <p>Core Message: True strength comes from within. Trust yourself and approach challenges with patience and
+            courage.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="flip-card" id="flip10">
+      <div class="flip-card-inner">
+        <div class="flip-card-front">
+          <img src="https://gfx.tarot.com/images/site/decks/universal-waite/full_size/9.jpg" alt="The Hermit">
+        </div>
+        <div class="flip-card-back">
+          <h2>The Hermit</h2>
+          <p>Card Number: 9</p>
+          <p>Element: Earth</p>
+          <p>Association: Virgo</p>
+          <p>Core Message: Withdraw from noise and seek wisdom within.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="flip-card" id="flip11">
+      <div class="flip-card-inner">
+        <div class="flip-card-front">
+          <img src="https://gfx.tarot.com/images/site/decks/universal-waite/full_size/10.jpg" alt="Wheel of Fortune">
+        </div>
+        <div class="flip-card-back">
+          <h2>Wheel of Fortune</h2>
+          <p>Card Number: 10</p>
+          <p>Element: Fire</p>
+          <p>Association: Jupiter</p>
+          <p>Core Message:
+            Embrace change, trust the timing, and stay open to new possibilities.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="flip-card" id="flip12">
+      <div class="flip-card-inner">
+        <div class="flip-card-front">
+          <img src="https://gfx.tarot.com/images/site/decks/universal-waite/full_size/11.jpg" alt="Justice">
+        </div>
+        <div class="flip-card-back">
+          <h2>Justice</h2>
+          <p>Card Number: 11</p>
+          <p>Element: Air</p>
+          <p>Association: Venus</p>
+          <p>Core Message: Be honest with yourself, take responsibility for your actions, and make decisions based on
+            truth rather than emotions.</p>
+        </div>
+      </div>
+    </div>
+  </span>
+
+  <span>
+    <div class="flip-card" id="flip13">
+      <div class="flip-card-inner">
+        <div class="flip-card-front">
+          <img src="https://gfx.tarot.com/images/site/decks/universal-waite/full_size/12.jpg" alt="The Hanged Man">
+        </div>
+        <div class="flip-card-back">
+          <h2>The Hanged Man</h2>
+          <p>Card Number: 12</p>
+          <p>Element: Water</p>
+          <p>Association: Neptune</p>
+          <p>Core Message: Stop fighting your situation and take a break. </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="flip-card" id="flip14">
+      <div class="flip-card-inner">
+        <div class="flip-card-front">
+          <img src="https://gfx.tarot.com/images/site/decks/universal-waite/full_size/13.jpg" alt="Death">
+        </div>
+        <div class="flip-card-back">
+          <h2>Death</h2>
+          <p>Card Number: 13</p>
+          <p>Element: Water</p>
+          <p>Association: Scorpio</p>
+          <p>Core Message:It is your responsibility to watch, pay careful attention, actively engage, and keep your
+            composure as the drama plays out.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="flip-card" id="flip15">
+      <div class="flip-card-inner">
+        <div class="flip-card-front">
+          <img src="https://gfx.tarot.com/images/site/decks/universal-waite/full_size/14.jpg" alt="Temperance">
+        </div>
+        <div class="flip-card-back">
+          <h2>Temperance</h2>
+          <p>Card Number: 14</p>
+          <p>Element: Fire</p>
+          <p>Association: Sagittarius</p>
+          <p>Core Message: Avoid extremes, practice moderation, and trust that steady, patient progress leads to lasting
+            harmony and healing.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="flip-card" id="flip16">
+      <div class="flip-card-inner">
+        <div class="flip-card-front">
+          <img src="https://gfx.tarot.com/images/site/decks/universal-waite/full_size/15.jpg" alt="The Devil">
+        </div>
+        <div class="flip-card-back">
+          <h2>The Devil</h2>
+          <p>Card Number: 15</p>
+          <p>Element: Earth</p>
+          <p>Association: Capricorn</p>
+          <p>Core Message: The chains binding you are looser than they feel — awareness is the first step to freedom.
+          </p>
+        </div>
+      </div>
+    </div>
+  </span>
+
+  <span>
+    <div class="flip-card" id="flip17">
+      <div class="flip-card-inner">
+        <div class="flip-card-front">
+          <img src="https://gfx.tarot.com/images/site/decks/universal-waite/full_size/16.jpg" alt="The Tower">
+        </div>
+        <div class="flip-card-back">
+          <h2>The Tower</h2>
+          <p>Card Number: 16</p>
+          <p>Element: Fire</p>
+          <p>Association: Mars</p>
+          <p>Core Message: The old ways are no longer useful, and you must find another set of beliefs, values and
+            processes to take their place. </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="flip-card" id="flip18">
+      <div class="flip-card-inner">
+        <div class="flip-card-front">
+          <img src="https://gfx.tarot.com/images/site/decks/universal-waite/full_size/17.jpg" alt="Death">
+        </div>
+        <div class="flip-card-back">
+          <h2>Death</h2>
+          <p>Card Number: 17</p>
+          <p>Element: Air</p>
+          <p>Association: Aquarius</p>
+          <p>Core Message:Remember that you hold within you all that you need for your fulfillment - the only thing that
+            you need is courage.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="flip-card" id="flip19">
+      <div class="flip-card-inner">
+        <div class="flip-card-front">
+          <img src="https://gfx.tarot.com/images/site/decks/universal-waite/full_size/18.jpg" alt="The Moon">
+        </div>
+        <div class="flip-card-back">
+          <h2>The Moon</h2>
+          <p>Card Number: 18</p>
+          <p>Element: Water</p>
+          <p>Association: Pisces</p>
+          <p>Core Message: The moon's light can bring you clarity and understanding and you should allow your intuition
+            to guide you through this darkness.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="flip-card" id="flip20">
+      <div class="flip-card-inner">
+        <div class="flip-card-front">
+          <img src="https://gfx.tarot.com/images/site/decks/universal-waite/full_size/19.jpg" alt="The Sun">
+        </div>
+        <div class="flip-card-back">
+          <h2>The Sun</h2>
+          <p>Card Number: 19</p>
+          <p>Element: Fire</p>
+          <p>Association: Leo</p>
+          <p>Core Message:Because of your own personal fulfillment, you provide others with inspiration and joy as well.
+          </p>
+        </div>
+      </div>
+    </div>
+  </span>
+
+  <span>
+    <div class="flip-card" id="flip21">
+      <div class="flip-card-inner">
+        <div class="flip-card-front">
+          <img src="https://gfx.tarot.com/images/site/decks/universal-waite/full_size/20.jpg" alt="Judgement">
+        </div>
+        <div class="flip-card-back">
+          <h2>Judgement</h2>
+          <p>Card Number: 20</p>
+          <p>Element: Fire</p>
+          <p>Association: Pluto</p>
+          <p>Core Message: Now is the time for self-evaluation; take stock of what truly matters to you. </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="flip-card" id="flip22">
+      <div class="flip-card-inner">
+        <div class="flip-card-front">
+          <img src="https://gfx.tarot.com/images/site/decks/universal-waite/full_size/21.jpg" alt="The World">
+        </div>
+        <div class="flip-card-back">
+          <h2>The World</h2>
+          <p>Card Number: 21</p>
+          <p>Element: Earth</p>
+          <p>Association: Saturn</p>
+          <p>Core Message:Consider setting new goals that align with your passions, perhaps by exploring creative
+            outlets or engaging in activities that expand your horizons.</p>
+        </div>
+      </div>
+    </div>
+  </span>
+
+</body>
+
+</html>
